@@ -1,0 +1,6 @@
+AAPL 
+TSLA; 
+MSOFT,
+MSFT
+ ? HUWEI
+ST BCKS

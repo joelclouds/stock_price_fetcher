@@ -1,0 +1,8 @@
+venv/
+output/
+output
+*.log
+*__pycache__/
+*.csv
+*.xlsx
+*.parquet
